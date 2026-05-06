@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #071824;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(#0b3a5a, #071824);
+  text-align: center;
+}
+
+button {
+  background: #4dd0e1;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #2bbbd1;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background: #0d2a3d;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: #0d2a3d;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.box {
+  background: #123a55;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: scale(1.05);
+  background: #1a4b6a;
+}
+
+.timeline div {
+  background: #123a55;
+  margin: 10px 0;
+  padding: 10px;
+  border-left: 4px solid #4dd0e1;
+  transition: 0.3s;
+}
+
+.timeline div:hover {
+  transform: translateX(10px);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #06131f;
+}
