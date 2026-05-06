@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Одеські Фонтани</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+  <h1>🌊 Одеські «Фонтани»</h1>
+  <p>Гідрологічна топоніміка • Трамвай • Оповзні</p>
+
+  <button onclick="scrollToSection('map')">Почати дослідження ↓</button>
+</header>
+
+<nav>
+  <button onclick="scrollToSection('map')">Карта</button>
+  <button onclick="scrollToSection('tram')">Трамвай</button>
+  <button onclick="scrollToSection('landslides')">Оповзні</button>
+  <button onclick="scrollToSection('conclusion')">Висновок</button>
+</nav>
+
+<section id="map" class="card reveal">
+  <h2>🗺️ Карта Фонтанів</h2>
+
+  <iframe
+    src="https://www.openstreetmap.org/export/embed.html?bbox=30.70%2C46.40%2C30.80%2C46.50"
+    width="100%" height="400">
+  </iframe>
+
+  <p>Станції Фонтану — це історичні трамвайні зупинки.</p>
+</section>
+
+<section id="tram" class="card reveal">
+  <h2>🚋 Трамвай і місто</h2>
+
+  <div class="grid">
+    <div class="box">1880 — конка до моря</div>
+    <div class="box">1906 — дачні маршрути</div>
+    <div class="box">1910 — електричний трамвай</div>
+    <div class="box">Фонтан — 1–16 станції</div>
+  </div>
+
+</section>
+
+<section id="landslides" class="card reveal">
+  <h2>🌍 Оповзні</h2>
+
+  <div class="timeline">
+    <div>1861 — перший великий оповзень</div>
+    <div>1898 — масові обвали</div>
+    <div>1918 — Ланжерон + Фонтан</div>
+    <div>1953 — найбільший оповзень</div>
+    <div>1957 — 13-та станція</div>
+    <div>Сьогодні — активні ризики</div>
+  </div>
+</section>
+
+<section id="conclusion" class="card reveal">
+  <h2>🧠 Висновок</h2>
+
+  <p>
+    Фонтани — це зона, де природні води, транспорт і геологія
+    створили унікальну міську систему.
+  </p>
+</section>
+
+<footer>
+  <p>Шкільний проєкт • Одеса</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
